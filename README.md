@@ -10,7 +10,7 @@ Welcome to my GitHub profile! I’m a full-stack software developer with a passi
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=jquery)
 ![Svelte](https://img.shields.io/badge/-Svelte-orange?style=flat-square&logo=svelte&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Golang](https://img.shields.io/badge/-Goland-007396?style=flat-square&logo=goland&logoColor=white)
+![Golang](https://img.shields.io/badge/-Golang-007396?style=flat-square&logo=goland&logoColor=white)
 ---
 
 ## 📫 Reach Me
